@@ -10,6 +10,7 @@ public class HierarchialMain {
 		d.work();
 		Manager3 m=new Manager3();
 		m.work();
+				
 	
 	}
 
