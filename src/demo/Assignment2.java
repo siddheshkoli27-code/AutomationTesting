@@ -49,6 +49,12 @@ public class Assignment2 {
 		System.out.println(p);
 		System.out.println("-------------");
 		
+		int a4=12,b4=-5;
+		System.out.println(a4>0 && b4>0);//6
+		
+		int p1=10;
+		System.out.println(++p1);
+		System.out.println(p1++);
 		
 
 	}
